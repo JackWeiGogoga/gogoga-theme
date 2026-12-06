@@ -4,6 +4,14 @@ All notable changes to gogoga theme are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-06
+
+### Changed
+- **Properties text size** goes up to 24px (was 18px) (#4, suggested by pinery-sls).
+
+### Fixed
+- Task checkboxes stayed 18px when you changed the text size in Settings → Appearance (#4, reported by pinery-sls). Checkboxes in notes now scale with the text size: still 18px at the default 15px, bigger or smaller with it. Checkboxes in settings and dialogs are unchanged.
+
 ## [0.4.0] - 2026-11-22
 
 ### Added
@@ -89,7 +97,8 @@ First public release.
 - Matching styles for Notebook Navigator and the properties side panel.
 - Style Settings: accent and inline code colors, body font, line width, table column floor, and opt-in toggles to hide the H1 divider, use one bullet shape, and use the system font rendering.
 
-[Unreleased]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.4.0...HEAD
+[Unreleased]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.5.0...HEAD
+[0.5.0]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.4.0...0.5.0
 [0.4.0]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.3.0...0.4.0
 [0.3.0]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.2.1...0.3.0
 [0.2.1]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.2.0...0.2.1

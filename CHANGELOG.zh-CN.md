@@ -4,6 +4,14 @@ gogoga 主题 每个版本的主要变化都记在这里。格式参照 [Keep a 
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-06
+
+### 改进
+- **笔记属性字号**最大能调到 24px（原来 18px）（#4，pinery-sls 的建议）。
+
+### 修复
+- 在「设置 → 外观」里调大正文字号后，任务清单的复选框还是 18px（#4，pinery-sls 反馈）。现在笔记里的复选框跟着正文字号变：默认 15px 时还是 18px，字号调大调小它跟着变。设置、弹窗里的复选框不变。
+
 ## [0.4.0] - 2026-11-22
 
 ### 新增
@@ -89,7 +97,8 @@ gogoga 主题 每个版本的主要变化都记在这里。格式参照 [Keep a 
 - Notebook Navigator 和属性侧栏的配套样式。
 - Style Settings：强调色和行内代码颜色、正文字体、行宽、表格最小列宽，以及「隐藏一级标题分隔线」「统一列表符号」「使用系统字体渲染」三个可选开关。
 
-[Unreleased]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.4.0...HEAD
+[Unreleased]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.5.0...HEAD
+[0.5.0]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.4.0...0.5.0
 [0.4.0]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.3.0...0.4.0
 [0.3.0]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.2.1...0.3.0
 [0.2.1]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.2.0...0.2.1

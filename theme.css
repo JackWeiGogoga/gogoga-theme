@@ -180,7 +180,7 @@ settings:
         type: variable-number-slider
         default: 12
         min: 11
-        max: 18
+        max: 24
         step: 1
         format: px
     -
@@ -1200,6 +1200,14 @@ body {
   background-color: var(--list-marker-color);
   border: none;
   border-radius: 0;
+}
+
+/* Task checkboxes follow the note text size: 18px at the default 15px, bigger
+   or smaller with Settings → Appearance → Font size (#4). Checkboxes in
+   settings and dialogs keep 18px. */
+.markdown-source-view,
+.markdown-rendered {
+  --checkbox-size: calc(var(--font-text-size, 15px) * 1.2);
 }
 
 /* Rendered task items indent 3ch, but the checkbox hangs back 1.5× its size
