@@ -53,6 +53,7 @@ list markers, and an H1-as-title layout with a divider.
   - Tasks and lists: round checkboxes; icons and colors for 21 task states such as `- [>]` `- [!]` `- [?]`; rainbow indent lines.
   - File explorer: icons by file type; folder icons in the accent color or a rainbow.
   - Adjustable properties text size.
+  - Center images: images on their own line are centered in Live Preview and reading view (not in lists or quotes).
 - **Writing aids without plugins**: focus mode, hover highlight and heading
   level markers also switch on with Obsidian's own features — see
   [below](#writing-aids).

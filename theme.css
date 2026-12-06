@@ -250,6 +250,14 @@ settings:
         type: class-toggle
         default: false
     -
+        id: gogoga-center-images
+        title: Center images
+        title.zh: 图片居中
+        description: Images on their own line are centered, in both editing and reading views. Images in lists and quotes stay where they are. An image in the middle of a sentence also moves onto its own centered line
+        description.zh: 单独一行的图片居中，编辑和阅读视图都生效；列表、引用里的图片不动。夹在一句话中间的图片也会单独占一行居中
+        type: class-toggle
+        default: false
+    -
         id: gg-heading-colors
         title: Heading colors
         title.zh: 标题配色
@@ -1752,6 +1760,30 @@ body.gogoga-bold-marker :is(.markdown-rendered strong, .markdown-rendered b, .cm
 body.gogoga-subpixel-text {
   -webkit-font-smoothing: auto;
   -moz-osx-font-smoothing: auto;
+}
+
+/* Center images (B 站 Xiaoyeap). Only images straight in a paragraph line:
+   lists, quotes, tables and callouts keep theirs. CSS can't see text nodes,
+   so an image in the middle of a sentence is centered on its own line too.
+   gogoga Image draws its own blocks: blocks with no alignment set get
+   .ggi-a-auto, and --ggi-default-align tells the plugin's toolbar and resize
+   handles that "default" now means centered. */
+body.gogoga-center-images {
+  --ggi-default-align: center;
+}
+body.gogoga-center-images .markdown-source-view.mod-cm6 .cm-content > .cm-line:not(.HyperMD-list-line, .HyperMD-quote) > .image-embed,
+body.gogoga-center-images .markdown-rendered .el-p > p > .image-embed {
+  display: flex;
+  width: fit-content;
+  margin-inline: auto;
+}
+body.gogoga-center-images .ggi-a-auto > .ggi-figure {
+  margin-inline: auto;
+}
+body.gogoga-center-images .ggi-a-auto .ggi-toolbar:not(.is-at-cell) {
+  left: 50%;
+  right: auto;
+  transform: translateX(-50%);
 }
 
 /* Hover highlight and focus mode. Three ways to switch each one on,

@@ -4,6 +4,11 @@ All notable changes to gogoga theme are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-07
+
+### Added
+- **Center images** (Bilibili feedback; in Style Settings, off by default): images on their own line are centered in Live Preview and reading view. Images in lists and quotes are left alone, and an image in the middle of a sentence also moves to its own centered line. With gogoga Image 0.9.0 or later, image blocks follow it too unless you've set their alignment.
+
 ## [0.5.0] - 2026-12-06
 
 ### Changed
@@ -97,7 +102,8 @@ First public release.
 - Matching styles for Notebook Navigator and the properties side panel.
 - Style Settings: accent and inline code colors, body font, line width, table column floor, and opt-in toggles to hide the H1 divider, use one bullet shape, and use the system font rendering.
 
-[Unreleased]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.5.0...HEAD
+[Unreleased]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.6.0...HEAD
+[0.6.0]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.5.0...0.6.0
 [0.5.0]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.4.0...0.5.0
 [0.4.0]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.3.0...0.4.0
 [0.3.0]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.2.1...0.3.0

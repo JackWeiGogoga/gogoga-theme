@@ -4,6 +4,11 @@ gogoga 主题 每个版本的主要变化都记在这里。格式参照 [Keep a 
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-07
+
+### 新增
+- **图片居中**（B 站反馈；在 Style Settings 里，默认关）：单独一行的图片在实时预览和阅读视图里居中。列表、引用里的图片不动；夹在一句话中间的图片也会单独占一行居中。配合 gogoga Image 0.9.0 及以上，没单独设过对齐的图片块也跟着居中。
+
 ## [0.5.0] - 2026-12-06
 
 ### 改进
@@ -97,7 +102,8 @@ gogoga 主题 每个版本的主要变化都记在这里。格式参照 [Keep a 
 - Notebook Navigator 和属性侧栏的配套样式。
 - Style Settings：强调色和行内代码颜色、正文字体、行宽、表格最小列宽，以及「隐藏一级标题分隔线」「统一列表符号」「使用系统字体渲染」三个可选开关。
 
-[Unreleased]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.5.0...HEAD
+[Unreleased]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.6.0...HEAD
+[0.6.0]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.5.0...0.6.0
 [0.5.0]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.4.0...0.5.0
 [0.4.0]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.3.0...0.4.0
 [0.3.0]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.2.1...0.3.0
