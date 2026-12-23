@@ -4,6 +4,8 @@ gogoga 主题 每个版本的主要变化都记在这里。格式参照 [Keep a 
 
 ## [Unreleased]
 
+## [0.6.1] - 2026-12-23
+
 ### 修复
 - 带圈序号和带圈字母（`①–⑨`、`⓪`、`Ⓐ–Ⓩ`、`➀–➈` 等）显示比正文偏大（B 站反馈）：这些字符现在回退到系统字体，尺寸与正文和 `⑩–⑳` 保持协调，英文与数字正文仍保持 Inter 字体。
 
@@ -105,7 +107,8 @@ gogoga 主题 每个版本的主要变化都记在这里。格式参照 [Keep a 
 - Notebook Navigator 和属性侧栏的配套样式。
 - Style Settings：强调色和行内代码颜色、正文字体、行宽、表格最小列宽，以及「隐藏一级标题分隔线」「统一列表符号」「使用系统字体渲染」三个可选开关。
 
-[Unreleased]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.6.0...HEAD
+[Unreleased]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.6.1...HEAD
+[0.6.1]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.6.0...0.6.1
 [0.6.0]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.5.0...0.6.0
 [0.5.0]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.4.0...0.5.0
 [0.4.0]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.3.0...0.4.0

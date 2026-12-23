@@ -4,6 +4,8 @@ All notable changes to gogoga theme are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+## [0.6.1] - 2026-12-23
+
 ### Fixed
 - Circled numbers and letters (`①–⑨`, `⓪`, `Ⓐ–Ⓩ`, `➀–➈`, etc.) rendered noticeably larger than surrounding text (Bilibili feedback). They now fall back to the system font to match normal text size and `⑩–⑳`, while Latin text and digits stay in Inter.
 
@@ -105,7 +107,8 @@ First public release.
 - Matching styles for Notebook Navigator and the properties side panel.
 - Style Settings: accent and inline code colors, body font, line width, table column floor, and opt-in toggles to hide the H1 divider, use one bullet shape, and use the system font rendering.
 
-[Unreleased]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.6.0...HEAD
+[Unreleased]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.6.1...HEAD
+[0.6.1]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.6.0...0.6.1
 [0.6.0]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.5.0...0.6.0
 [0.5.0]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.4.0...0.5.0
 [0.4.0]: https://github.com/JackWeiGogoga/gogoga-theme/compare/0.3.0...0.4.0
