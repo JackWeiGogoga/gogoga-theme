@@ -4,6 +4,9 @@ All notable changes to gogoga theme are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+### Fixed
+- Circled numbers and letters (`①–⑨`, `⓪`, `Ⓐ–Ⓩ`, `➀–➈`, etc.) rendered noticeably larger than surrounding text (Bilibili feedback). They now fall back to the system font to match normal text size and `⑩–⑳`, while Latin text and digits stay in Inter.
+
 ## [0.6.0] - 2026-12-07
 
 ### Added

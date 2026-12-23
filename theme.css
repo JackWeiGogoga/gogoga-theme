@@ -553,6 +553,30 @@ settings:
 /* ------------------------------------------------------------
    Shared (non-color) variables — typography, sizing, spacing
    ------------------------------------------------------------ */
+/* Obsidian's bundled InterVariable draws circled/enclosed alphanumerics
+   (①–⑨, ⓪, Ⓐ–Ⓩ, ➀–➈, 🄰–🅉) at ~1.39em, noticeably larger than surrounding
+   text and ⑩–⑳. Re-declare the same bundled variable font under an alias
+   that excludes Enclosed Alphanumerics (U+2460–24FF), Dingbat circled digits
+   (U+2776–2793), and Squared Latin capitals (U+1F130–1F149) so those
+   characters fall back to system fonts while Latin/digits stay in Inter. */
+@font-face {
+  font-family: "gg-Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./public/InterVariable.woff2");
+  unicode-range: U+0000-245F, U+2500-2775, U+2794-1F12F, U+1F14A-10FFFF;
+}
+
+@font-face {
+  font-family: "gg-Inter";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./public/InterVariable-Italic.woff2");
+  unicode-range: U+0000-245F, U+2500-2775, U+2794-1F12F, U+1F14A-10FFFF;
+}
+
 body {
   /* Tolaria renders text with grayscale antialiasing (index.css :root),
      which reads noticeably lighter on macOS than the subpixel default
@@ -563,13 +587,20 @@ body {
   text-rendering: optimizeLegibility;
 
   /* Fonts */
-  --font-interface-theme: "Inter", -apple-system, BlinkMacSystemFont,
-    "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-  /* Style Settings can override the first family; the fallback stack
-     survives either way */
-  --font-text-theme: var(--gg-font-text, "Inter"), -apple-system,
+  /* Replace Inter inside Obsidian's --font-default too so platforms whose
+     primary UI font lacks circled glyphs (e.g. Windows Segoe UI) do not
+     fall through into un-ranged Inter ahead of Segoe UI Symbol / system CJK */
+  --font-default: ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui,
+    "Segoe UI", "Google Sans Flex", Roboto, "gg-Inter", "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+  --font-interface-theme: "gg-Inter", ui-sans-serif, -apple-system,
     BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell,
     sans-serif;
+  /* Style Settings can override the first family; the fallback stack
+     survives either way */
+  --font-text-theme: var(--gg-font-text, "gg-Inter"), ui-sans-serif,
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu,
+    Cantarell, sans-serif;
   --font-monospace-theme: "SF Mono", ui-monospace, "IBM Plex Mono",
     "Fira Code", "JetBrains Mono", Menlo, monospace;
 
